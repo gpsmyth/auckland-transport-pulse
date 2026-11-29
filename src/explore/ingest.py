@@ -8,7 +8,7 @@ import requests
 from dotenv import load_dotenv
 
 load_dotenv()  # looks for .env in this folder, then walks up to the repo root
-key = os.environ["AT_SUBSCRIPTION_KEY"]  # fails loudly if it's missing
+key = os.environ["AT_API_KEY_PRIMARY"]  # fails loudly if it's missing
 
 ENDPOINTS = {
     "servicealerts": "https://api.at.govt.nz/realtime/legacy/servicealerts",
