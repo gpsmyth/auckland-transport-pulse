@@ -42,3 +42,27 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+
+# --- Local data (raw API snapshots can get large) ---
+data/
+
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
