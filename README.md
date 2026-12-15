@@ -50,3 +50,13 @@ python -m json.tool data/raw/tripupdates/dt=*/<filename>.json | head -80
 ```
 
 If a number of files are resident and you use `*.json`, it will not work as `shell` expands into how many fileanes are resident in the given directory.
+
+## What the feeds return
+
+- The envelope shape, and the findings so far (cancelled trips with schedule_relationship 3, the odd early/late split, and the roughly 1 MB trip-updates payload) are captured via [feeds.md](docs/feeds.md)
+
+## Notes Timeline
+
+### 2026-012-08
+- `dt=format` was created for `HIVE` friendly setup
+- `ingest.py` moved under `src` folder
